@@ -8,6 +8,9 @@ import fairyFigmaImage from "../../assets/projects/fairy-fluffy-tail-figma.png";
 import fairyVideosImage from "../../assets/projects/fairy-fluffy-tail-videos.png";
 import fluffyTailDesktopImage from "../../assets/projects/fluffy-tail-desktop.png";
 import fluffyTailMobileImage from "../../assets/projects/fluffy-tail-mobile.jpeg";
+import rifmotekaHomeImage from "../../assets/projects/rifmoteka-home.png";
+import rifmotekaAuthorImage from "../../assets/projects/rifmoteka-author.png";
+import rifmotekaMobileImage from "../../assets/projects/rifmoteka-mobile.jpeg";
 import "./personal-project.css";
 
 interface ProjectStep {
@@ -58,7 +61,7 @@ const projects: PersonalProjectData[] = [
   {
     name: "Раскраски пушистого хвостика",
     description:
-      "Сайт с раскрасками. Раскраски можно выбирать по темам, скачивать и распечатывать.",
+      "Сайт с раскрасками.",
     url: "https://fluffy-tail.art/",
     linkText: "Открыть сайт",
     technologies: ["React", "TypeScript", "Vite", "GitHub Copilot", "Промпт-инжиниринг", "Генерация изображений"],
@@ -68,19 +71,19 @@ const projects: PersonalProjectData[] = [
         number: "01",
         title: "Создала сайт",
         description:
-          "Разработала адаптивный сайт на React и TypeScript с каталогом разделов и поиском, используя GitHub Copilot для помощи в написании кода.",
+          "Разработала адаптивный сайт на React и TypeScript с раскрасками, использовала GitHub Copilot для помощи в написании кода.(именно для помощи)",
       },
       {
         number: "02",
         title: "Подготовила раскраски",
         description:
-          "Составляла и уточняла промпты для генерации изображений, отбирала результаты и подготавливала превью разделов.",
+          "Составляла промпты для генерации изображений, отбирала результаты и подготавливала превью разделов.",
       },
       {
         number: "03",
         title: "Опубликовала проект",
         description:
-          "Разместила сайт на собственном домене, настроила автоматическую публикацию, SEO и Яндекс Метрику.",
+          "Разместила сайт на собственном домене, настроила автоматическую публикацию, SEO, Яндекс Метрику и Google Аналитику.",
       },
     ],
     gallery: [
@@ -181,6 +184,52 @@ const projects: PersonalProjectData[] = [
         src: catsVkCommunityImage,
         alt: "Сообщество «Милые кошки» во ВКонтакте с примерами публикаций",
         caption: "Сообщество и публикации во ВКонтакте",
+      },
+    ],
+  },
+  {
+    name: "Рифмотека",
+    description:
+      "Сайт со стихами русских поэтов.",
+    url: "https://rifmoteka.ru/",
+    linkText: "Открыть сайт",
+    technologies: ["React", "JavaScript", "Vite", "GitHub Copilot", "SEO"],
+    steps: [
+      {
+        number: "01",
+        title: "Создала сайт",
+        description:
+          "Разработала сайт на React и TypeScript с русскими писателями, используя GitHub Copilot для помощи в написании кода.(именно для помощи)",
+      },
+      {
+        number: "02",
+        title: "Подготовила каталог",
+        description:
+          "Подбирала произведения, сверяла тексты с источниками и добавляла сведения о поэтах.",
+      },
+      {
+        number: "03",
+        title: "Опубликовала проект",
+        description:
+          "Разместила сайт на собственном домене, настроила SEO, Яндекс Метрику и Google Аналитику.",
+      },
+    ],
+    gallery: [
+      {
+        src: rifmotekaHomeImage,
+        alt: "Главная страница Рифмотеки с каталогом русских поэтов",
+        caption: "Каталог авторов",
+      },
+      {
+        src: rifmotekaAuthorImage,
+        alt: "Страница Александра Пушкина со списком стихотворений",
+        caption: "Страница автора",
+      },
+      {
+        src: rifmotekaMobileImage,
+        alt: "Мобильная версия главной страницы Рифмотеки",
+        caption: "Мобильная версия сайта",
+        compact: true,
       },
     ],
   },
